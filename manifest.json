@@ -1,0 +1,34 @@
+{
+    "name": "sam3",
+    "url": "https://github.com/harpreetsahota204/sam3_ris_lad",
+    "models": [
+        {
+            "base_name": "harpreetsahota/sam3_ris_lad",
+            "base_filename":"sam3_ris_lad",
+            "author": "Meta AI",
+            "license": "SAM License",
+            "source": "https://huggingface.co/harpreetsahota/sam3_ris_lad",
+            "description": "SAM3 (Segment Anything Model 3) performs promptable segmentation on images using text or visual prompts. Supports concept segmentation (find all instances), visual segmentation (specific instances), automatic segmentation, and visual embeddings.",
+            "tags": [
+                "embeddings",
+                "torch",
+                "zero-shot",
+                "segmentation",
+                "segment-anything",
+                "detections",
+                "instance-segmentation",
+                "visual-prompting"
+            ],
+            "date_added": "2025-12-16",
+            "requirements": {
+                "packages": ["huggingface-hub","transformers", "torch", "torchvision"],
+                "cpu": {
+                    "support": true
+                },
+                "gpu": {
+                    "support": true
+                }
+            }
+        }
+   ]
+}
